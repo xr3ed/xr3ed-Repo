@@ -2420,14 +2420,14 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Cinefreak.cs3",
         "status": 1,
-        "version": 31,
+        "version": 36,
         "name": "Cinefreak",
         "internalName": "Cinefreak",
         "authors": [
             "Phisher98"
         ],
         "description": "Bangla/Hindi Movies/Series",
-        "fileSize": 294241,
+        "fileSize": 315716,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "bn",
         "tvTypes": [
@@ -2437,7 +2437,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
         "apiVersion": 1,
-        "fileHash": "sha256-72b5d7ddd6a819f83610e0302e36ca3706821754700f90b14a0c2e4999c39c3b"
+        "fileHash": "sha256-4da7225d3dff5980440ef43da9367beb6eeceece30288990bca377ab7393b8d3"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Cinemacity.cs3",
@@ -3623,6 +3623,26 @@
         "iconUrl": "https://i.postimg.cc/FRwFFtyT/logo.png",
         "apiVersion": 1,
         "fileHash": "sha256-b34bce0f8745ae5a7e399e569638ab55cca068dddc528f78aa3283fe31a158e5"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TamilMV.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "TamilMV",
+        "internalName": "TamilMV",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies (direct stream / magnet / torrent)",
+        "fileSize": 195800,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "ta",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-f15321bb962bdcbd5b4ed78f92a0718a78765b63d50b15558cf59977699f1072"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ToonHub.cs3",
