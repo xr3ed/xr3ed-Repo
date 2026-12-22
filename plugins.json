@@ -2421,6 +2421,48 @@
         "fileHash": "sha256-bce3b381867f14a6a286ae13187043886322e687d3e6198df7fed59587799004"
     },
     {
+        "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/BapPhim.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "BapPhim",
+        "internalName": "BapPhim",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Bắp Phim - Vietnamese movies, series & anime (4K, Vietsub, Thuyết Minh)",
+        "fileSize": 235505,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "vi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "apiVersion": 1,
+        "fileHash": "sha256-c21fc04130c230de289ea6e7fe523e063cac28341c532ccfb950f2df2f4b0ef8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/BlogDePelis.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "BlogDePelis",
+        "internalName": "BlogDePelis",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Blog de Pelis - Películas, series y anime en español",
+        "fileSize": 218643,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "es",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "apiVersion": 1,
+        "fileHash": "sha256-af1a4f7124ebd4ae2a5523bace3ae1ed5baccb2d513b945593c52f1889620169"
+    },
+    {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/ByeDPI.cs3",
         "status": 1,
         "version": 6,
@@ -3166,14 +3208,14 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/MovieBoxProvider.cs3",
         "status": 1,
-        "version": 50,
+        "version": 51,
         "name": "MovieBoxProvider",
         "internalName": "MovieBoxProvider",
         "authors": [
             "NivinCNC,Phisher98"
         ],
         "description": "Multi Language Movies and Series Provider",
-        "fileSize": 365312,
+        "fileSize": 376474,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -3182,7 +3224,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/moviebox.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b10824615456507f0f15aa0162c8a8ac7e95b8755642182f0b243b586b8c861b"
+        "fileHash": "sha256-5639dcf0ee4c0767f653026b0a2f1145c37b673d69605b917ae0ece9a6f56f6f"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/MovieNestBD.cs3",
@@ -3636,7 +3678,7 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 770,
+        "version": 771,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -3644,7 +3686,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2481642,
+        "fileSize": 2498514,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -3657,7 +3699,7 @@
         ],
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-c7dff2aa874a7015b3e7bf3db67b837962e8e27b110bf375d66a94b23d6ff466"
+        "fileHash": "sha256-1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/StremioAddon.cs3",
