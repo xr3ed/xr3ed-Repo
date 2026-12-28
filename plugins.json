@@ -2115,14 +2115,14 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimeDekhoProvider.cs3",
         "status": 1,
-        "version": 79,
+        "version": 80,
         "name": "AnimeDekhoProvider",
         "internalName": "AnimeDekhoProvider",
         "authors": [
             "Phisher98"
         ],
         "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
-        "fileSize": 348739,
+        "fileSize": 360261,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -2132,19 +2132,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AnimeDekhoProvider.png",
         "apiVersion": 1,
-        "fileHash": "sha256-33c1d662d1ae969a0288633ed4603f3c096d54bbf9bc41349fdf541ecd7925e3"
+        "fileHash": "sha256-62ab28388fa5c695899329f10444846920d8f0661ebfdf14f01a03092d6dab4d"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Animedubhindi.cs3",
         "status": 1,
-        "version": 14,
+        "version": 18,
         "name": "Animedubhindi",
         "internalName": "Animedubhindi",
         "authors": [
             "Phisher98"
         ],
         "description": "Anime in Multi Lang",
-        "fileSize": 253771,
+        "fileSize": 277173,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -2154,7 +2154,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animedubhindi.png",
         "apiVersion": 1,
-        "fileHash": "sha256-3ecea6db27326842ef4c3e59e8dac8aa7c223cfefe91de3340101b9f354f2a74"
+        "fileHash": "sha256-17fd1221984b0a1c09fccc3042667c3586792a6563eb3eb8d8d2a093f879c7b4"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Animekhor.cs3",
@@ -2246,14 +2246,14 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/AnimeSubs.cs3",
         "status": 1,
-        "version": 4,
+        "version": 6,
         "name": "AnimeSubs",
         "internalName": "AnimeSubs",
         "authors": [
             "Phisher98"
         ],
         "description": "Auto-loads styled soft ASS anime subtitles across CloudStream extensions.",
-        "fileSize": 373960,
+        "fileSize": 378959,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -2265,7 +2265,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/animesubs.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2c0469130c2f4ee64f2122d7a2a3e4b4bedba79cb522feee3009b5676dd1387b"
+        "fileHash": "sha256-f6202b1413fddeb44fa389b7d1e7c0a4493c30fca1839369899e1eb57c2da4fe"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Animexin.cs3",
@@ -2594,14 +2594,14 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Desicinemas.cs3",
         "status": 1,
-        "version": 22,
+        "version": 23,
         "name": "Desicinemas",
         "internalName": "Desicinemas",
         "authors": [
             "Phisher98"
         ],
         "description": "Contains BollyZone",
-        "fileSize": 224608,
+        "fileSize": 224328,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -2610,7 +2610,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Desicinemas.png",
         "apiVersion": 1,
-        "fileHash": "sha256-161e481a9b9f159bb0251df12d8368da2d5dda20c5ac86605d8f93aac2e99c24"
+        "fileHash": "sha256-4c9c3d038ab66eab3c88dcb08bce237965cd8c11f29d96d6f07493ea3f60f4ba"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Donghuastream.cs3",
@@ -3065,13 +3065,13 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/KisskhProvider.cs3",
         "status": 1,
-        "version": 31,
+        "version": 32,
         "name": "KisskhProvider",
         "internalName": "KisskhProvider",
         "authors": [
             "Phisher98,Hexated,Peerless"
         ],
-        "fileSize": 217894,
+        "fileSize": 217946,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -3082,7 +3082,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/KisskhProvider.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0d67d9332e851268caa8eee70c3539bad2949e91d43e460f39fcd5ddf5422a0e"
+        "fileHash": "sha256-d525d5a61ad892e0fa56b96ff8b805edeace9178d38cb7b8d5f8db3834b800d5"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Latanime.cs3",
@@ -3793,6 +3793,32 @@
         "fileHash": "sha256-70ab380b3608342b1b287f0854b2579036ee63ed5e0305a25ff97e050ee745fa"
     },
     {
+        "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/SubMaster.cs3",
+        "status": 1,
+        "version": 17,
+        "name": "SubMaster",
+        "internalName": "SubMaster",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "All-in-one subtitle loader for CloudStream extensions. Auto-loads styled ASS/SSA anime subtitles (TsukiHime, AnimeTosho, Full Dialogue & Signs/Songs modes) and movie/TV subtitles (OpenSubtitles v3, Gestdown, YTS-Subs, Subf2m, built-in slots, optional Wyzie/SubDL keys). Stream instantly with per-type (Anime/Movies/TV), per-source, multi-language, format (SRT/VTT/ASS/SSA), and SDH controls — no API key required.",
+        "fileSize": 435818,
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA",
+            "TvSeries",
+            "Movie",
+            "AsianDrama",
+            "Documentary"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/SubMaster.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-777d536bc543035e59d88b6c14533d6781b8dc0fd1310d4db14b24248361aa22"
+    },
+    {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/SuperStream.cs3",
         "status": 1,
         "version": 62,
@@ -3926,14 +3952,14 @@
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/Topstreamfilm.cs3",
         "status": 1,
-        "version": 10,
+        "version": 14,
         "name": "Topstreamfilm",
         "internalName": "Topstreamfilm",
         "authors": [
             "Phisher"
         ],
         "description": "Filme  and Serien (German)",
-        "fileSize": 190356,
+        "fileSize": 205576,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "de",
         "tvTypes": [
@@ -3942,7 +3968,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Topstreamfilm.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-df0faa04d58363fd78e801e1639049159c6a2b3cfb735c3f58932a3c7c591a2c"
+        "fileHash": "sha256-143d523a73189e989045f6af89082d478c30a6b3e8e2ef6e26c179192d45ba72"
     },
     {
         "url": "https://raw.githubusercontent.com/xr3ed/xr3ed-Repo/builds/TorraStream.cs3",
